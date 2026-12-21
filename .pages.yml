@@ -1,0 +1,200 @@
+# Pages CMS: alle Inhalte der Website bearbeiten. Aufbau und Design liegen im Code und sind nicht bearbeitbar.
+# Tipp für den Verein: erst alle Änderungen machen, dann einmal speichern. Jede Speicherung veröffentlicht die Seite neu.
+media:
+  input: uploads
+  output: /uploads
+  categories: [image, document]
+ 
+content:
+  - name: termine
+    label: Termine
+    type: file
+    path: termine.json
+    format: json
+    fields:
+      - name: termine
+        label: Termine
+        description: Vergangene Termine verschwinden automatisch. Die nächsten 3 erscheinen auf der Startseite.
+        type: object
+        list: true
+        fields:
+          - { name: datum, label: Datum, type: date, required: true, options: { format: "yyyy-MM-dd" } }
+          - { name: uhrzeit, label: Uhrzeit, type: string, description: "z. B. 14:30", pattern: "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+          - { name: kategorie, label: Art, type: select, required: true, options: { values: ["Fußball", "Verein"] } }
+          - { name: titel, label: Titel, type: string, required: true, description: "z. B. 1. Mannschaft gegen SV Muster", options: { maxlength: 70 } }
+          - { name: ort, label: Ort, type: string, options: { maxlength: 60 } }
+          - { name: info, label: Zusatzinfo, type: string, options: { maxlength: 90 } }
+ 
+  - name: training
+    label: Trainingszeiten
+    type: file
+    path: training.json
+    format: json
+    fields:
+      - name: training
+        label: Trainingszeiten
+        description: Erscheinen auf der Seite Termine & Training und im Kasten „Heute Training“ auf der Startseite.
+        type: object
+        list: true
+        fields:
+          - { name: gruppe, label: Mannschaft, type: string, required: true, options: { maxlength: 40 } }
+          - { name: tage, label: Tage, type: select, list: true, required: true, options: { values: ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"] } }
+          - { name: von, label: Von, type: string, required: true, description: "z. B. 17:00", pattern: "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+          - { name: bis, label: Bis, type: string, required: true, description: "z. B. 18:30", pattern: "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+ 
+  - name: mannschaften
+    label: Mannschaften
+    type: file
+    path: mannschaften.json
+    format: json
+    fields:
+      - { name: einleitung, label: Text oben auf der Seite, type: string, options: { maxlength: 160 } }
+      - name: mannschaften
+        label: Mannschaften
+        description: Reihenfolge per Ziehen ändern. Mannschaften ohne Foto erscheinen als Liste.
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true, description: "z. B. 1. Mannschaft oder E1-Junioren", options: { maxlength: 40 } }
+          - { name: bereich, label: Bereich, type: select, required: true, options: { values: ["Senioren", "Junioren"] } }
+          - { name: liga, label: Liga, type: string, options: { maxlength: 40 } }
+          - { name: trainer, label: Trainer, type: string, description: "mehrere mit Komma trennen", options: { maxlength: 80 } }
+          - { name: bild, label: Mannschaftsfoto, type: image, description: "wird automatisch verkleinert" }
+          - { name: bildunterschrift, label: Bildunterschrift, type: string, description: "z. B. Saison 2026/27", options: { maxlength: 40 } }
+          - { name: text, label: Text, type: text, description: "Leerzeile = neuer Absatz" }
+ 
+  - name: startseite
+    label: Startseite
+    type: file
+    path: startseite.json
+    format: json
+    fields:
+      - { name: kleine_zeile, label: Kleine Zeile über der Überschrift, type: string, options: { maxlength: 60 } }
+      - { name: ueberschrift, label: Große Überschrift, type: string, required: true, options: { maxlength: 45 } }
+      - { name: kurztext, label: Kurzer Text darunter, type: string, options: { maxlength: 140 } }
+      - { name: titelbild, label: Titelbild, type: image, required: true }
+      - { name: titelbild_text, label: Text auf dem Titelbild, type: string, description: "z. B. 1. Mannschaft · Bezirksliga", options: { maxlength: 40 } }
+      - { name: ueber_uns, label: Text „Über uns“, type: text, description: "Leerzeile = neuer Absatz" }
+      - name: kacheln
+        label: Drei Kacheln unter dem Titelbild
+        type: object
+        list: { max: 3 }
+        fields:
+          - { name: bild, label: Bild, type: image, required: true }
+          - { name: kategorie, label: Kleine Zeile, type: string, options: { maxlength: 20 } }
+          - { name: titel, label: Text, type: string, required: true, options: { maxlength: 60 } }
+          - { name: link, label: Führt zu, type: select, options: { values: ["/", "/termine.html", "/termine.html#training", "/mannschaften.html", "/mannschaften.html#senioren", "/mannschaften.html#junioren", "/verein.html", "/verein.html#geschichte", "/vorstand.html", "/sponsoren.html", "/sponsoren.html#sponsor-werden", "/sponsoren.html#spenden", "/sponsoren.html#fanartikel", "/satzung.html", "/kontakt.html"] } }
+ 
+  - name: verein
+    label: Verein und Geschichte
+    type: file
+    path: verein.json
+    format: json
+    fields:
+      - { name: einleitung, label: Text oben auf der Seite, type: string, options: { maxlength: 160 } }
+      - { name: ueber_uns, label: Über uns, type: text, description: "Leerzeile = neuer Absatz" }
+      - { name: satzung, label: Satzung (PDF), type: file }
+      - { name: beitragsordnung, label: Beitragsordnung (PDF), type: file }
+      - name: zeitleiste
+        label: Zeitleiste
+        type: object
+        list: true
+        fields:
+          - { name: jahr, label: Jahr, type: string, required: true, options: { maxlength: 9 } }
+          - { name: text, label: Text, type: string, required: true, options: { maxlength: 160 } }
+      - name: fotos
+        label: Fotos zur Geschichte
+        type: object
+        list: true
+        fields:
+          - { name: bild, label: Foto, type: image, required: true }
+          - { name: unterschrift, label: Bildunterschrift, type: string, options: { maxlength: 80 } }
+      - { name: geschichte, label: Die ganze Geschichte, type: text, description: "Leerzeile = neuer Absatz" }
+ 
+  - name: vorstand
+    label: Vorstand
+    type: file
+    path: vorstand.json
+    format: json
+    fields:
+      - { name: einleitung, label: Text oben auf der Seite, type: text }
+      - name: personen
+        label: Vorstandsmitglieder
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true, options: { maxlength: 60 } }
+          - { name: funktion, label: Funktion, type: string, required: true, options: { maxlength: 60 } }
+ 
+  - name: sponsoren
+    label: Sponsoren, Spenden, Fanartikel
+    type: file
+    path: sponsoren.json
+    format: json
+    fields:
+      - { name: einleitung, label: Text oben auf der Seite, type: string, options: { maxlength: 160 } }
+      - name: hauptpartner
+        label: Hauptpartner (große Kästen)
+        type: object
+        list: true
+        fields:
+          - { name: bezeichnung, label: Bezeichnung, type: string, description: "z. B. Hauptsponsor", options: { maxlength: 40 } }
+          - { name: name, label: Firma, type: string, required: true, options: { maxlength: 60 } }
+          - { name: info, label: Zusatz, type: string, options: { maxlength: 80 } }
+      - name: sponsoren
+        label: Sponsoren und Förderer (Liste)
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Firma, type: string, required: true, options: { maxlength: 60 } }
+      - { name: sponsoring_text, label: Text „Sponsor werden“, type: text }
+      - name: werbemittel
+        label: Werbemöglichkeiten
+        description: Erscheinen auch als Auswahl im Anfrageformular.
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Werbemittel, type: string, required: true, options: { maxlength: 50 } }
+          - { name: info, label: Zusatz, type: string, options: { maxlength: 40 } }
+      - { name: sponsoring_hinweis, label: Hinweis unter den Werbemöglichkeiten, type: string }
+      - { name: spenden_text, label: Text „Spenden“, type: text }
+      - { name: kontoinhaber, label: Kontoinhaber, type: string, required: true }
+      - { name: bank, label: Bank, type: string, required: true }
+      - { name: iban, label: IBAN, type: string, required: true }
+      - { name: bic, label: BIC, type: string }
+      - name: fanartikel
+        label: Fanartikel
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Artikel, type: string, required: true }
+          - { name: text, label: Beschreibung, type: string }
+          - { name: preis, label: Preis, type: string, description: "z. B. 25,00 €" }
+          - { name: link, label: Bestell-Link, type: string, description: "z. B. WhatsApp-Link" }
+ 
+  - name: allgemein
+    label: Vereinsdaten, Logos und Kontakt
+    type: file
+    path: allgemein.json
+    format: json
+    fields:
+      - { name: vereinsname, label: Vereinsname laut Register (Impressum), type: string, required: true }
+      - { name: kurzname, label: Kurzname, type: string, required: true }
+      - { name: untertitel, label: Untertitel auf der Startseite, type: string, required: true }
+      - { name: logo_sport, label: Logo Sport (Wappen, auch Browser-Symbol), type: image, required: true, description: "am besten PNG mit transparentem Hintergrund" }
+      - { name: logo_kultur, label: Logo Verein (rund), type: image, description: "am besten PNG mit transparentem Hintergrund" }
+      - { name: email, label: E-Mail, type: string, required: true }
+      - { name: telefon, label: Telefon (Impressum und Kontakt), type: string, required: true }
+      - { name: whatsapp, label: WhatsApp-Nummer, type: string }
+      - { name: instagram, label: Instagram-Name, type: string, description: "ohne @" }
+      - { name: facebook, label: Facebook-Link, type: string }
+      - { name: sportplatz_name, label: Sportplatz, type: string, required: true }
+      - { name: sportplatz_adresse, label: Adresse Sportplatz, type: string, required: true }
+      - { name: sitz_strasse, label: Vereinssitz Straße, type: string, required: true }
+      - { name: sitz_ort, label: Vereinssitz PLZ und Ort, type: string, required: true }
+      - { name: vorsitz_1, label: 1. Vorsitzender (Impressum), type: string, required: true }
+      - { name: vorsitz_2, label: 2. Vorsitzender (Impressum), type: string, required: true }
+      - { name: registergericht, label: Registergericht, type: string, required: true }
+      - { name: registernummer, label: Registernummer, type: string, required: true }
+      - { name: spielplan_link, label: Link zum Spielplan (fussball.de), type: string }
+ 
