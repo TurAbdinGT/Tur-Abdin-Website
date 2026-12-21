@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="https://turabdin-gt.de{{PFAD}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="https://turabdin-gt.de{{PFAD}}">
+<meta property="og:image" content="https://turabdin-gt.de/og-image.jpg">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+{{HEAD}}
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-pfeil" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.65-4.8A8.5 8.5 0 1 1 7.9 19.4Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2Z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+</svg>
+
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="/" aria-label="{{KURZNAME}}, Startseite">
+      {{LOGO_SPORT}}
+      <b>{{KURZNAME}}</b>
+    </a>
+    <div class="kopf-rechts">
+      <a class="kopf-sym" href="https://wa.me/{{WA}}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-wa"/></svg></a>
+      <a class="kopf-sym" href="{{INSTA}}" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-insta"/></svg></a>
+      <details class="menu">
+        <summary><svg class="icon"><use href="#i-menu"/></svg>Menü</summary>
+        <nav class="menu-panel" aria-label="Menü">{{MENU}}</nav>
+      </details>
+    </div>
+  </div>
+</header>
+<nav class="nav" aria-label="Hauptmenü"><div class="wrap">{{NAV}}</div></nav>
+
+<main id="inhalt">
+{{CONTENT}}
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div class="logos-klein">
+        {{LOGO_SPORT_FUSS}}
+        {{LOGO_KULTUR_FUSS}}
+      </div>
+      <div class="sozial">
+        <a class="btn wa-btn" href="https://wa.me/{{WA}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn insta-btn" href="{{INSTA}}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-insta"/></svg>Instagram</a>
+      </div>
+    </div>
+    <div class="spalten">{{FUSSNAV}}</div>
+    <div class="fuss-unten">
+      <p>© <span class="jahr">2026</span> {{KURZNAME}} 1979 e. V.</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="leiste" aria-label="Schnellzugriff">
+  <a class="btn symbol" href="{{ROUTE}}" target="_blank" rel="noopener" aria-label="Route zum Sportplatz"><svg class="icon"><use href="#i-pin"/></svg></a>
+  <a class="btn symbol" href="https://wa.me/{{WA}}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-wa"/></svg></a>
+  <a class="btn symbol" href="{{INSTA}}" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-insta"/></svg></a>
+  <a class="btn btn-gelb" href="/termine.html#training">Probetraining</a>
+</nav>
+
+<script>
+(function(){
+  var heute=new Date();heute.setHours(0,0,0,0);
+  // Vergangene Termine ausblenden, ohne neu zu veroeffentlichen
+  document.querySelectorAll('.termine').forEach(function(liste){
+    var max=+liste.dataset.max||99,n=0;
+    liste.querySelectorAll('[data-datum]').forEach(function(li){
+      if(new Date(li.dataset.datum+'T00:00:00')<heute||n>=max){li.remove()}else{n++}
+    });
+    if(!n){liste.outerHTML='<p class="termine-leer">Gerade stehen keine Termine an.</p>'}
+  });
+  // Heutiges Training markieren
+  var tag=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'][new Date().getDay()];
+  document.querySelectorAll('[data-tage]').forEach(function(el){
+    var ja=el.dataset.tage.split(',').indexOf(tag)>-1;
+    if(el.tagName==='TR'){if(ja)el.classList.add('heute')}else if(!ja){el.remove()}
+  });
+  var hl=document.querySelector('.heute-liste');
+  if(hl&&!hl.children.length){hl.outerHTML='<p class="termine-leer">Heute ist kein Training.</p>'}
+  // Menue schliessen
+  var menu=document.querySelector('.menu');
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.open=false})});
+  document.addEventListener('click',function(e){if(menu.open&&!menu.contains(e.target))menu.open=false});
+  // IBAN kopieren
+  document.querySelectorAll('.kopieren').forEach(function(b){b.addEventListener('click',function(){
+    if(!navigator.clipboard)return;
+    navigator.clipboard.writeText(b.dataset.text).then(function(){var t=b.textContent;b.textContent='Kopiert';setTimeout(function(){b.textContent=t},1800)});
+  })});
+  // Anliegen im Formular vorwaehlen
+  var an=new URLSearchParams(location.search).get('anliegen'),sel=document.querySelector('select[name=anliegen]');
+  if(an&&sel){sel.value=an}
+  // Linie unter der Kopfzeile erst beim Scrollen
+  var kopf=document.querySelector('.kopf'),tick=false;
+  addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){kopf.classList.toggle('gescrollt',scrollY>8);tick=false})},{passive:true});
+  var akt=document.querySelector('.nav [aria-current]');if(akt&&akt.parentNode.scrollWidth>akt.parentNode.clientWidth){akt.parentNode.scrollLeft=akt.offsetLeft-20}
+  document.querySelectorAll('.jahr').forEach(function(s){s.textContent=new Date().getFullYear()});
+})();
+</script>
+</body>
+</html>

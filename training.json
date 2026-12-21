@@ -1,0 +1,55 @@
+{
+  "training": [
+    {
+      "gruppe": "1. und 2. Mannschaft",
+      "tage": [
+        "Dienstag",
+        "Donnerstag"
+      ],
+      "von": "19:00",
+      "bis": "20:30"
+    },
+    {
+      "gruppe": "A-Junioren",
+      "tage": [
+        "Dienstag",
+        "Donnerstag"
+      ],
+      "von": "18:00",
+      "bis": "19:30"
+    },
+    {
+      "gruppe": "B-Junioren",
+      "tage": [
+        "Dienstag",
+        "Donnerstag"
+      ],
+      "von": "17:30",
+      "bis": "19:00"
+    },
+    {
+      "gruppe": "C-, D- und E-Junioren",
+      "tage": [
+        "Montag"
+      ],
+      "von": "17:00",
+      "bis": "18:30"
+    },
+    {
+      "gruppe": "C-, D- und E-Junioren",
+      "tage": [
+        "Donnerstag"
+      ],
+      "von": "16:30",
+      "bis": "17:45"
+    },
+    {
+      "gruppe": "G-Junioren",
+      "tage": [
+        "Mittwoch"
+      ],
+      "von": "16:00",
+      "bis": "17:15"
+    }
+  ]
+}

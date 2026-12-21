@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://turabdin-gt.de/sitemap.xml

@@ -1,0 +1,28 @@
+{
+  "kleine_zeile": "Aramäischer Sport- und Kulturverein",
+  "ueberschrift": "Tur Abdin Gütersloh. Seit 1979.",
+  "kurztext": "2 Senioren-Mannschaften, 7 Jugendmannschaften. Probetraining ist kostenlos.",
+  "titelbild": "/images/hero-erste.webp",
+  "titelbild_text": "1. Mannschaft · Bezirksliga",
+  "ueber_uns": "Tur Abdin Gütersloh 1979 e. V. gehört heute zu den großen Sport- und Kulturvereinen im Kreis Gütersloh. Der Verein wurde im Herbst 1979 von aramäischen Migranten gegründet und sollte für die hier lebenden Aramäer eine erste Anlaufstelle für jegliche Belange sein.\n\nHeute spielen bei uns 2 Senioren-Mannschaften und 7 Jugendmannschaften von der G- bis zur A-Jugend. Kostenlose Schnupperstunden sind während der Trainingszeiten jederzeit möglich.",
+  "kacheln": [
+    {
+      "bild": "/images/d-jugend.webp",
+      "kategorie": "Junioren",
+      "titel": "7 Jugendmannschaften von der G- bis zur A-Jugend",
+      "link": "/mannschaften.html#junioren"
+    },
+    {
+      "bild": "/images/zweite.webp",
+      "kategorie": "Probetraining",
+      "titel": "Kostenlos mittrainieren während der Trainingszeiten",
+      "link": "/termine.html#training"
+    },
+    {
+      "bild": "/images/gruendung.webp",
+      "kategorie": "Verein",
+      "titel": "Seit 1979: die Geschichte von Tur Abdin",
+      "link": "/verein.html#geschichte"
+    }
+  ]
+}

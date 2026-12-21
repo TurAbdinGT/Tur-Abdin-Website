@@ -1,0 +1,86 @@
+{
+  "einleitung": "2 Senioren-Mannschaften und 7 Jugendmannschaften in der Saison 2026/27.",
+  "mannschaften": [
+    {
+      "name": "1. Mannschaft",
+      "bereich": "Senioren",
+      "liga": "Bezirksliga",
+      "trainer": "Tim Manstein",
+      "bild": "/images/erste.webp",
+      "bildunterschrift": "Saison 2026/27",
+      "text": "Die erste Fußballmannschaft bei Tur Abdin Gütersloh ging erstmals 1982 in den offiziellen Spielbetrieb. Anfangs noch als Hobbymannschaft gegründet, hat sich die Mannschaft innerhalb der Jahre einige große Pokale und Titel nach Hause geholt."
+    },
+    {
+      "name": "2. Mannschaft",
+      "bereich": "Senioren",
+      "liga": "Kreisliga B",
+      "trainer": "Sharbel Saomi",
+      "bild": "/images/zweite.webp",
+      "bildunterschrift": "Saison 2026/27",
+      "text": "Unsere zweite Mannschaft ging erstmalig im Jahr 2000 offiziell in den Spielbetrieb."
+    },
+    {
+      "name": "A-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Habib Dik",
+      "bild": "",
+      "bildunterschrift": "",
+      "text": ""
+    },
+    {
+      "name": "B-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Lukas Cinar",
+      "bild": "",
+      "bildunterschrift": "",
+      "text": ""
+    },
+    {
+      "name": "C-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Miroslav Slijepcevic",
+      "bild": "",
+      "bildunterschrift": "",
+      "text": ""
+    },
+    {
+      "name": "D-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Lukas Cinar",
+      "bild": "/images/d-jugend.webp",
+      "bildunterschrift": "Saison 2026/27",
+      "text": ""
+    },
+    {
+      "name": "E1-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Silas Kahramann, Matay Celik",
+      "bild": "/images/e-jugend.webp",
+      "bildunterschrift": "Saison 2026/27",
+      "text": ""
+    },
+    {
+      "name": "E2-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Anna Wiziald, Ishtar Bakir",
+      "bild": "",
+      "bildunterschrift": "",
+      "text": ""
+    },
+    {
+      "name": "G-Junioren",
+      "bereich": "Junioren",
+      "liga": "",
+      "trainer": "Habib Akay",
+      "bild": "",
+      "bildunterschrift": "",
+      "text": ""
+    }
+  ]
+}

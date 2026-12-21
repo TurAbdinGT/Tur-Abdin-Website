@@ -1,0 +1,53 @@
+{
+  "einleitung": "Der Vorstand wird alle 2 Jahre in der Generalhauptversammlung von den Mitgliedern per Stimmenmehrheit gewählt. Alle Vorstandsmitglieder üben ihr Amt ehrenamtlich aus.",
+  "personen": [
+    {
+      "name": "Nurettin Tastekin",
+      "funktion": "1. Vorsitzender"
+    },
+    {
+      "name": "Mathay Aydin",
+      "funktion": "2. Vorsitzender"
+    },
+    {
+      "name": "Fehmi Gök",
+      "funktion": "Geschäftsführer"
+    },
+    {
+      "name": "Robert Gök",
+      "funktion": "Protokollführer und Social Media"
+    },
+    {
+      "name": "Serdal Coban",
+      "funktion": "Sportliche Leitung"
+    },
+    {
+      "name": "Augin Kahramann",
+      "funktion": "Jugendgeschäftsführer"
+    },
+    {
+      "name": "Gevriye Kaymaz",
+      "funktion": "1. Kassierer"
+    },
+    {
+      "name": "Ishak Gök",
+      "funktion": "2. Kassierer"
+    },
+    {
+      "name": "Habib Dik",
+      "funktion": "Jugendabteilung"
+    },
+    {
+      "name": "Aydin Cilgin",
+      "funktion": "Beisitzer"
+    },
+    {
+      "name": "Aziz Konuk",
+      "funktion": "Jugendobmann"
+    },
+    {
+      "name": "Michael Gök",
+      "funktion": "Sponsoring"
+    }
+  ]
+}
