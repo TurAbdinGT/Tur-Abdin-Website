@@ -1,5 +1,4 @@
 {
-  "hinweis": "Platzhalter für die Demo. Echte Termine trägt der Verein selbst ein.",
   "termine": [
     {
       "datum": "2026-12-13",
@@ -7,14 +6,6 @@
       "kategorie": "Fußball",
       "titel": "1. Mannschaft gegen Gegner folgt",
       "ort": "Sportplatz Kamphof",
-      "info": "Platzhalter für die Demo"
-    },
-    {
-      "datum": "2026-12-19",
-      "uhrzeit": "18:00",
-      "kategorie": "Verein",
-      "titel": "Vereinsfeier",
-      "ort": "Ort folgt",
       "info": "Platzhalter für die Demo"
     },
     {
