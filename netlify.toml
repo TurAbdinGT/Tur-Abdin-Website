@@ -1,5 +1,5 @@
 [build]
-  command = "mkdir -p content src/public/fonts src/public/images src/public/uploads && cp allgemein.json mannschaften.json sponsoren.json startseite.json termine.json training.json verein.json vorstand.json content/ && cp layout.html datenschutz.html src/ && cp style.css robots.txt favicon.png apple-touch-icon.png og-image.jpg src/public/ && cp *.woff2 src/public/fonts/ && cp *.webp src/public/images/ && node build.mjs"
+  command = "mkdir -p content src/public/fonts src/public/images src/public/uploads uploads && cp allgemein.json mannschaften.json sponsoren.json startseite.json termine.json training.json verein.json vorstand.json content/ && cp layout.html datenschutz.html src/ && cp style.css robots.txt favicon.png apple-touch-icon.png og-image.jpg src/public/ && cp *.woff2 src/public/fonts/ && cp *.webp src/public/images/ && cp -r uploads/. src/public/uploads/ && node build.mjs"
   publish = "dist"
 
 [[headers]]
